@@ -1,0 +1,10 @@
+{
+    "name": "Word Counter",
+    "image": "mcr.microsoft.com/devcontainers/rust:1",
+    "postCreateCommand": "rustc --version && cargo --version",
+    "customizations": {
+        "vscode": {
+            "extensions": ["rust-lang.rust-analyzer", "vadimcn.vscode-lldb"]
+        }
+    }
+}
